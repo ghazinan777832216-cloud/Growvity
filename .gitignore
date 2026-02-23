@@ -1,0 +1,19 @@
+# React Frontend (Growvity)
+/Growvity/frontend/react/node_modules/
+/Growvity/frontend/react/dist/
+/Growvity/frontend/react/.vite/
+/Growvity/frontend/react/*.local
+/Growvity/frontend/react/pnpm-lock.yaml
+/Growvity/frontend/react/.pnpm-store/
+/Growvity/frontend/react/coverage/
+/Growvity/frontend/react/tsconfig.tsbuildinfo
+
+# Node / Frontend
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.stylelintcache
+.vite/
