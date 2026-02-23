@@ -1,0 +1,136 @@
+.map-component {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.map-view {
+    height: 100%;
+    width: 100%;
+}
+
+.map-toolbar-container {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+.map-toolbar {
+    display: flex;
+    align-items: center;
+    background: var(--bg-secondary);
+    backdrop-filter: blur(12px);
+    padding: 6px;
+    border-radius: 8px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--border-color);
+    pointer-events: auto;
+    gap: 4px;
+}
+
+.toolbar-group {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.toolbar-divider {
+    width: 1px;
+    height: 20px;
+    background: var(--border-color);
+    margin: 0 6px;
+}
+
+.toolbar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.toolbar-btn:hover {
+    background: #f0f0f0;
+    color: var(--accent-orange);
+}
+
+.toolbar-btn.active {
+    background: #f0f0f0;
+    color: var(--accent-orange);
+}
+
+.control-panel h3 {
+    margin: 0 0 8px 0;
+    color: var(--text-primary);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.control-panel p {
+    margin: 0 0 12px 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.instructions ul {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--text-muted);
+}
+
+.instructions li {
+    margin-bottom: 4px;
+    font-size: 12px;
+}
+
+/* ArcGIS widget customization to match dark theme */
+.esri-sketch {
+    background: var(--bg-tertiary) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+}
+
+.esri-view .esri-sketch__button {
+    background: transparent !important;
+    color: var(--text-secondary) !important;
+    border-radius: 4px !important;
+    transition: all 0.2s ease !important;
+}
+
+.esri-view .esri-sketch__button:hover {
+    background-color: var(--bg-hover) !important;
+    color: var(--text-primary) !important;
+}
+
+.esri-view .esri-sketch__button--active {
+    background-color: var(--accent-orange) !important;
+    color: white !important;
+}
+
+.esri-component {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+.esri-widget {
+    background-color: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+@media (max-width: 768px) {
+    .map-controls {
+        bottom: 10px;
+        left: 10px;
+        right: 10px;
+        max-width: none;
+    }
+}
